@@ -18,3 +18,7 @@ MAKEFUN_INPUT_DIR=/tmp/rle-test/input MAKEFUN_OUTPUT_DIR=/tmp/rle-test/output no
 The directories default to `/input` and `/output` when their variables are unset.
 
 Join make.fun: https://make.fun/r/t2m0zqpw
+
+## Byte count
+
+`main.ts`: **265 bytes** (`wc -c`). Passes the sample, a 10,000-character single run, a 12-character run, alternating `ABABAB`, and single `A`, with exact trailing newlines. Verified locally with Node 24.22.1.
